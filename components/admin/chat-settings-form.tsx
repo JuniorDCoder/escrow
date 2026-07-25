@@ -36,8 +36,8 @@ export function ChatSettingsForm({ settings }: { settings: Settings }) {
       <CardHeader>
         <CardTitle>Live chat</CardTitle>
         <CardDescription>
-          Paste the embed snippet from a free live-chat provider — Tawk.to, Crisp, Tidio, or similar. This replaces
-          the floating WhatsApp button site-wide with the provider&apos;s own chat bubble, on every page.
+          Paste the embed snippet from a live-chat provider — Chatwoot, Tawk.to, Crisp, Tidio, or similar. This
+          replaces the floating WhatsApp button site-wide with the provider&apos;s own chat bubble, on every page.
         </CardDescription>
       </CardHeader>
       <CardContent className="max-w-lg space-y-4">
@@ -52,12 +52,12 @@ export function ChatSettingsForm({ settings }: { settings: Settings }) {
             rows={8}
             value={embedCode}
             onChange={(e) => setEmbedCode(e.target.value)}
-            placeholder={`Paste the whole <script>...</script> block your provider gives you — e.g. from Tawk.to's Admin → Chat Widget → the "Add script" page. It's fine to include the <script> tags, they're stripped automatically.`}
+            placeholder={`Paste the whole <script>...</script> block your provider gives you — e.g. from Chatwoot's Inbox Settings → Configuration → "Copy code", or Tawk.to's Admin → Chat Widget → "Add script" page. It's fine to include the <script> tags, they're stripped automatically.`}
             className="font-mono text-xs"
           />
           <p className="text-xs text-muted-foreground">
-            Free options: tawk.to, crisp.chat, tidio.com. Create an account, add this site, and copy the widget code
-            it gives you here.
+            Options: chatwoot.com (self-hosted or cloud), tawk.to, crisp.chat, tidio.com. Create an account, add this
+            site, and copy the widget code it gives you here.
           </p>
         </div>
         {error && <p className="text-sm text-destructive">{error}</p>}
